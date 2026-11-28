@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TOKEN RADAR — fitted token launch radar</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="blip" aria-hidden="true"></span>
+    <div>
+      <h1>TOKEN RADAR</h1>
+      <p class="tagline">A fitted radar for token launches: every pre-token protocol in the snapshot, priced by a curve fitted to the protocols that already trade — never a guessed multiple.</p>
+    </div>
+  </div>
+  <div class="stamp" id="stamp">loading…</div>
+</header>
+
+<nav class="tabs" aria-label="Views">
+  <a href="#/board" data-tab="board">Board</a>
+  <a href="#/live" data-tab="live">Live tokens</a>
+  <a href="#/model" data-tab="model">Model &amp; proof</a>
+</nav>
+
+<main id="view" tabindex="-1"></main>
+
+<footer class="foot">
+  <p>Built from one sealed snapshot; the model is fitted to the snapshot itself at build time and no figure is typed in by hand.
+  The board ranks pre-token protocols only; protocols that already trade are shown separately, at the market's own value.
+  A farm plan is a research note, not financial advice.</p>
+</footer>
+
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
